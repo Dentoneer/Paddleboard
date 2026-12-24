@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-24 13:29",
+  "fetched_at": "2026-12-24 22:35",
   "ideal_min": 100,
   "ideal_max": 600,
   "ideal_label": "100-600 CFS",
@@ -12,9 +12,9 @@
       "lat": 33.3497222,
       "lon": -97.0355556,
       "paddle_type": "river",
-      "latest_flow": 51.9,
-      "latest_gage": 8.89,
-      "latest_dt": "2026-12-24T05:30:00.000-06:00",
+      "latest_flow": 51.0,
+      "latest_gage": 8.88,
+      "latest_dt": "2026-12-24T15:30:00.000-06:00",
       "condition": {
         "label": "Marginal",
         "color": "#f97316"
@@ -22,7 +22,7 @@
       "hist_flow": [
         {
           "dt": "2026-09-24",
-          "value": 7.04
+          "value": 7.06
         },
         {
           "dt": "2026-09-25",
@@ -386,7 +386,7 @@
         },
         {
           "dt": "2026-12-24",
-          "value": 51.55
+          "value": 51.59
         }
       ],
       "hist_gage": [
@@ -1871,9 +1871,9 @@
       "lat": 33.0456773,
       "lon": -96.9611173,
       "paddle_type": "river",
-      "latest_flow": 252.0,
-      "latest_gage": 5.53,
-      "latest_dt": "2026-12-24T05:30:00.000-06:00",
+      "latest_flow": 259.0,
+      "latest_gage": 5.56,
+      "latest_dt": "2026-12-24T15:30:00.000-06:00",
       "condition": {
         "label": "Good",
         "color": "#22c55e"
@@ -1881,7 +1881,7 @@
       "hist_flow": [
         {
           "dt": "2026-09-24",
-          "value": 406.28
+          "value": 405.38
         },
         {
           "dt": "2026-09-25",
@@ -2245,7 +2245,7 @@
         },
         {
           "dt": "2026-12-24",
-          "value": 256.52
+          "value": 253.78
         }
       ],
       "hist_gage": [
@@ -2615,7 +2615,7 @@
         },
         {
           "dt": "2026-12-24",
-          "value": 5.55
+          "value": 5.54
         }
       ],
       "yoy_labels": [
@@ -3730,9 +3730,9 @@
       "lat": 32.8893,
       "lon": -96.7567,
       "paddle_type": "river",
-      "latest_flow": 26.1,
-      "latest_gage": 70.4,
-      "latest_dt": "2026-12-24T06:15:00.000-06:00",
+      "latest_flow": 20.1,
+      "latest_gage": 70.32,
+      "latest_dt": "2026-12-24T15:15:00.000-06:00",
       "condition": {
         "label": "Too Low",
         "color": "#ef4444"
@@ -3740,7 +3740,7 @@
       "hist_flow": [
         {
           "dt": "2026-09-24",
-          "value": 2.47
+          "value": 2.55
         },
         {
           "dt": "2026-09-25",
@@ -4104,7 +4104,7 @@
         },
         {
           "dt": "2026-12-24",
-          "value": 30.92
+          "value": 26.39
         }
       ],
       "hist_gage": [
@@ -4474,7 +4474,7 @@
         },
         {
           "dt": "2026-12-24",
-          "value": 70.45
+          "value": 70.4
         }
       ],
       "yoy_labels": [
@@ -5589,9 +5589,9 @@
       "lat": 32.878,
       "lon": -96.545,
       "paddle_type": "lake",
-      "latest_flow": 22.1,
-      "latest_gage": 6.42,
-      "latest_dt": "2026-12-24T06:15:00.000-06:00",
+      "latest_flow": 18.4,
+      "latest_gage": 6.35,
+      "latest_dt": "2026-12-24T15:15:00.000-06:00",
       "condition": {
         "label": "Good - Flat Water",
         "color": "#22c55e"
@@ -5963,7 +5963,7 @@
         },
         {
           "dt": "2026-12-24",
-          "value": 24.71
+          "value": 21.58
         }
       ],
       "hist_gage": [
@@ -6333,7 +6333,7 @@
         },
         {
           "dt": "2026-12-24",
-          "value": 6.47
+          "value": 6.41
         }
       ],
       "yoy_labels": [
